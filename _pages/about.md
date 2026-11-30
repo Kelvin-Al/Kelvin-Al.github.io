@@ -22,6 +22,12 @@ My interests lie at the intersection of **optimization**, **large language model
   <a class="academic-text-link" href="{{ '/cv/' | relative_url }}">View curriculum vitae <span aria-hidden="true">→</span></a>
 </div>
 
+<h2 id="work">Recent work</h2>
+
+Selected open-source contributions and research experiments. Follow the links for code, evidence, and current project status.
+
+{% include recent-work.html %}
+
 <h2 id="research">Research interests</h2>
 
 <dl class="research-list">

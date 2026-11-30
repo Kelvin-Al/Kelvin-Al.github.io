@@ -42,6 +42,15 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--academic-accent
 .education-entry h3 { margin: 0 0 .3rem; font-size: .95em; }
 .education-entry p { margin: 0; color: var(--academic-muted); font-size: .85em; }
 .academic-note { color: var(--academic-muted); font-size: .8em !important; }
+.recent-work-list { padding: 0; margin: 0 0 2rem; list-style: none; }
+.recent-work-entry { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1.5rem; padding: 1.5rem 0; border-bottom: 1px solid var(--global-border-color); }
+.recent-work-meta { display: flex; flex-direction: column; gap: .4rem; padding-top: .1rem; color: var(--academic-muted); font-size: .7em; line-height: 1.6; }
+.recent-work-meta time { color: var(--academic-accent); font-weight: 600; }
+.recent-work-area { margin: 0 0 .35rem !important; color: var(--academic-accent); font-size: .65em !important; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.recent-work-content h3 { margin: 0 0 .65rem; font-size: 1.02em; line-height: 1.4; }
+.recent-work-content p { margin: 0 0 .65rem; font-size: .88em; }
+.recent-work-content .recent-work-detail { color: var(--academic-muted); font-size: .78em; }
+.recent-work-links { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin-top: .8rem; font-size: .78em; text-underline-offset: 4px; }
 .page__footer { position: relative; bottom: auto; clear: both; margin-top: 3rem; background: var(--academic-surface); }
 .page__footer-copyright { line-height: 1.8; }
 .greedy-nav .visible-links .theme-switch { display: inline-flex; position: static; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; margin: 0; padding: .4rem; background: transparent; color: var(--global-masthead-link-color); cursor: pointer; }
@@ -57,6 +66,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--academic-accent
   .page__title { font-size: 1.8em; }
   .academic-lead { font-size: 1.8rem !important; }
   .education-entry { grid-template-columns: 1fr; gap: .3rem; }
+  .recent-work-entry { grid-template-columns: 1fr; gap: .7rem; }
+  .recent-work-meta { flex-direction: row; flex-wrap: wrap; gap: .4rem 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
