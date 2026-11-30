@@ -1,7 +1,7 @@
 {% include base_path %}
 
 <!-- start custom head snippets -->
-<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url }}">
