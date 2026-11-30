@@ -1,64 +1,35 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+  - /cv-json/
+  - /resume-json
 ---
 
-{% include base_path %}
+**Sunkai LYU** · Ph.D. student, HKUST IEDA<br>
+[{{ site.author.email }}](mailto:{{ site.author.email }}) · [GitHub](https://github.com/{{ site.author.github }})
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**Hong Kong University of Science and Technology**<br>
+Ph.D. student, Department of Industrial Engineering and Decision Analytics · Current
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+**Peking University**<br>
+B.Sc. in Biostatistics, School of Mathematical Sciences · 2026
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Research interests
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+Optimization, large language models, statistical learning, and AI for science. I am particularly interested in work with clear mathematical foundations and interpretability.
+
+## Academic background
+
+Statistics, computer science, and mathematics.
+
+## Contact
+
+I welcome opportunities for research discussion and collaboration. Please reach out at [{{ site.author.email }}](mailto:{{ site.author.email }}).
+
+<button class="academic-button cv-print" type="button" onclick="window.print()">Print / Save as PDF <span aria-hidden="true">↗</span></button>
