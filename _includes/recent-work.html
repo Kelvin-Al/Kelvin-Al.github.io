@@ -1,0 +1,20 @@
+<ol class="recent-work-list">
+  {% for work in site.data.recent_work %}
+  <li class="recent-work-entry">
+    <div class="recent-work-meta">
+      <time datetime="{{ work.date }}">{{ work.date | date: "%b %Y" }}</time>
+      <span>{{ work.status }}</span>
+    </div>
+    <div class="recent-work-content">
+      <p class="recent-work-area">{{ work.area }}</p>
+      <h3>{{ work.title }}</h3>
+      <p>{{ work.summary }}</p>
+      <p class="recent-work-detail">{{ work.detail }}</p>
+      <div class="recent-work-links">
+        <a href="{{ work.url }}">{{ work.link_label }} <span aria-hidden="true">↗</span></a>
+        {% if work.code_url %}<a href="{{ work.code_url }}">{{ work.code_label }} <span aria-hidden="true">↗</span></a>{% endif %}
+      </div>
+    </div>
+  </li>
+  {% endfor %}
+</ol>

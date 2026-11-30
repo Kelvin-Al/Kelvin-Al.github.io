@@ -24,6 +24,16 @@ B.Sc. in Biostatistics, School of Mathematical Sciences · 2026
 
 Optimization, large language models, statistical learning, and AI for science. I am particularly interested in work with clear mathematical foundations and interpretability.
 
+## Selected projects & contributions
+
+{% for work in site.data.recent_work %}
+### {{ work.title }}
+
+{{ work.date | date: "%B %Y" }} · {{ work.status }}
+
+{{ work.summary }} [{{ work.link_label }}]({{ work.url }})
+{% endfor %}
+
 ## Academic background
 
 Statistics, computer science, and mathematics.
