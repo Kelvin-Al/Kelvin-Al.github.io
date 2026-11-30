@@ -11,6 +11,10 @@ author_profile: true
 
 {% include base_path %}
 
+{% if site.publications.size == 0 %}
+<p>For information about my research, please <a href="{{ '/#research' | relative_url }}">see my research interests</a> or <a href="mailto:{{ site.author.email }}">get in touch</a>.</p>
+{% endif %}
+
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
